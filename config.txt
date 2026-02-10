@@ -1,0 +1,17 @@
+# Maze configuration file
+# Lines starting with '#' are comments
+
+WIDTH=15  # Maze width (number of cells)
+HEIGHT=10        # Maze height (number of cells)
+
+ENTRY=0,0  # Coordinates of maze entrance (x,y)
+EXIT=9,14   # Coordinates of maze exit (x,y)
+
+OUTPUT_FILE=maze.txt   # Output file name
+
+PERFECT=True       # Whether the maze is perfect (only one path from ENTRY to EXIT)
+
+# Optional keys
+SEED=42         # Random seed for reproducibility
+ALGORITHM=recursive_backtracker      # Maze generation algorithm: dfs, prim, recursive_backtracker
+DISPLAY_MODE=mlx # Display mode: MLX
